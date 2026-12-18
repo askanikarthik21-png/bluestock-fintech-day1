@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# Ignore original and downloaded raw datasets
+data/raw/*.csv
+data/raw/*.json
+
+# Ignore original PDF documents
+reports/*.pdf
+
+# Ignore downloaded MFAPI scheme list
+schemes_backup.json
